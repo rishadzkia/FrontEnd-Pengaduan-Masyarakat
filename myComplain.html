@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pengaduan Masyarakat</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&family=TASA+Explorer:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav>
+        <div class="container">
+          <div class="nav-brand">
+            <h1>LAPOR!</h1>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#layanan">Tentang</a></li>
+            <li><a href="">Buat Aduan</a></li>
+            <li><a href="">Cek Status</a></li>
+          </ul>
+
+          <div class="nav-auth">
+            <div class="user-menu">
+              <button class="user-menu-btn">
+                <span class="user-icon">👤</span>
+                <span class="user-name">John Doe</span>
+                <span class="user-arrow">🔻</span>
+              </button>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">
+                  <span class="item-icon">⭐</span>
+                  Profile
+                </a>
+                <a href="" class="dropdown-item">
+                  <span class="item-icon">📥</span>
+                 My Complain
+                </a>
+                <a href="" class="dropdown-item">
+                  <span class="item-icon">🔘</span>
+                 Logout
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- End Navbar -->
+
+    <!-- Main Content -->
+    <section class="complain-section">
+      <div class="container">
+        <div class="page-header">
+          <h2>My Complains</h2>
+          <p>Daftar Pengaduan yang Telah Anda Kirimkan</p>
+        </div>
+
+        <!-- Filter & Search -->
+        <div class="complains-terse">
+          <div class="search-box">
+            <input type="text" placeholder="Cari Pengaduan..." />
+            <button class="btn-search">🔎</button>
+          </div>
+          <div class="filter-box">
+            <select name="">
+              <option value="">Semua Status</option>
+              <option value="">Pending</option>
+              <option value="">Diproses</option>
+              <option value="">Selesai</option>
+              <option value="">Ditolak</option>
+            </select>
+          </div>
+        </div>
+        <div class="complain-list">
+          <!-- Card -->
+          <div class="complain-card">
+            <div class="complain-header">
+              <div class="complain-no">
+                <span class="label-no">No. Aduan: </span>
+                <span class="value">ADU-12345</span>
+              </div>
+              <span class="badge badge-status badge-pending bg-danger"
+                >Pending</span
+              >
+            </div>
+            <div class="complain-body">
+              <h3 class="complain-title">Orang gila di Dayeuh</h3>
+              <div class="complain-row">
+                <div class="row-tanggal">
+                  <span class="icon">📆</span>
+                  <span>28 November 2025</span>
+                </div>
+                <div class="row-tanggal">
+                  <span class="icon">📍</span>
+                  <span>Jl. Raya Jonggol Dayeuh</span>
+                </div>
+                <div class="row-tanggal">
+                  <span class="icon">🔖</span>
+                  <span>Meresahkan</span>
+                </div>
+              </div>
+              <p class="complain-text">Orang gila di Dayeuh meresahkan warga</p>
+            </div>
+            <div class="complain-foot">
+              <a href="" class="btn btn-detail">Lihat Detail</a>
+              <a href="" class="btn btn-delete">Hapus Detail</a>
+            </div>
+          </div>
+          <div class="complain-card">
+            <div class="complain-header">
+              <div class="complain-no">
+                <span class="label-no">No. Aduan: </span>
+                <span class="value">ADU-12345</span>
+              </div>
+              <span class="badge badge-status bg-danger">Pending</span>
+            </div>
+            <div class="complain-body">
+              <h3 class="complain-title">Orang gila di Dayeuh</h3>
+              <div class="complain-row">
+                <div class="row-tanggal">
+                  <span class="icon">📆</span>
+                  <span>28 November 2025</span>
+                </div>
+                <div class="row-tanggal">
+                  <span class="icon">📍</span>
+                  <span>Jl. Raya Jonggol Dayeuh</span>
+                </div>
+                <div class="row-tanggal">
+                  <span class="icon">🔖</span>
+                  <span>Meresahkan</span>
+                </div>
+              </div>
+              <p class="complain-text">Orang gila di Dayeuh meresahkan warga</p>
+              <div class="alasan-ditolak">
+                <strong>Alasan Penolakan: </strong> Terlihat normal, tapi suka
+                berkeliaran dan ngomong sendiri
+              </div>
+            </div>
+            <div class="complain-foot">
+              <a href="" class="btn btn-detail">Lihat Detail</a>
+              <a href="" class="btn btn-delete">Hapus Detail</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Content -->
+
+    <!-- Section Cek Status -->
+    <section class="cek-status-section" id="status">
+      <div class="container">
+        <h2 class="status-title">Cek Status Anda</h2>
+        <div class="cek-status">
+          <input
+            type="text"
+            placeholder="Masukkan nomor aduan (Contoh: ADUAN-2345)"
+          />
+          <button class="btn btn-primary">Cek Status</button>
+        </div>
+      </div>
+    </section>
+    <!-- End Cek Status -->
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p $copy;>
+          2025 LAPOR! - Sistem Pengaduan Masyarakat. Made by Si Jukii
+        </p>
+        <p>Hubungi Kami: +6281234567</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+
+
+    <script>
+        const userMenuBtn = document.querySelector(".user-menu-btn");
+        const dropdownMenu = document.querySelector(".dropdown-menu");
+
+        if(userMenuBtn){
+            userMenuBtn.addEventListener('click', function (e){
+                e.stopPropagation();
+                dropdownMenu.classList.toggle("show");
+            })
+            document.addEventListener('click', function(){
+                dropdownMenu.classList.remove("show");
+            });
+        }
+    </script>
+  </body>
+</html>
